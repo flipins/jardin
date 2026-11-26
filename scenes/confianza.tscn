@@ -1,0 +1,145 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://scripts/confianza.gd" id="juego"]
+[ext_resource type="Script" path="res://scripts/cortina_pasto.gd" id="pasto"]
+[ext_resource type="Texture2D" path="res://assets/gatitos/claro.png" id="fondo"]
+
+[ext_resource type="Shader" path="res://scripts/hierba_delantera.gdshader" id="oclusion"]
+[ext_resource type="Texture2D" path="res://assets/gatitos/profundidad.png" id="profundidad"]
+[ext_resource type="Script" path="res://scripts/mirada_pasto.gd" id="mirada"]
+
+[ext_resource type="Script" path="res://scripts/senuelo.gd" id="cebo"]
+
+[ext_resource type="Texture2D" path="res://assets/gatitos/mano_ofrecida.png" id="palma"]
+
+[sub_resource type="ShaderMaterial" id="hierba"]
+resource_local_to_scene = true
+shader = ExtResource("oclusion")
+shader_parameter/raices = ExtResource("profundidad")
+
+[sub_resource type="StyleBoxFlat" id="papel"]
+bg_color = Color(0.96, 0.92, 0.82, 0.97)
+border_color = Color(0.75, 0.61, 0.39, 1)
+border_width_top = 3
+content_margin_left = 20.0
+content_margin_right = 20.0
+content_margin_top = 9.0
+content_margin_bottom = 12.0
+
+[node name="Confianza" type="Control"]
+process_mode = 3
+anchor_right = 1.0
+anchor_bottom = 1.0
+script = ExtResource("juego")
+
+[node name="Claro" type="Control" parent="."]
+anchor_right = 1.0
+anchor_bottom = 1.0
+visible = false
+
+[node name="Paisaje" type="TextureRect" parent="Claro"]
+anchor_right = 1.0
+anchor_bottom = 0.0
+expand_mode = 1
+stretch_mode = 0
+texture = ExtResource("fondo")
+texture_filter = 1
+mouse_filter = 2
+
+[node name="Retrato" type="TextureRect" parent="Claro"]
+unique_name_in_owner = true
+expand_mode = 1
+stretch_mode = 5
+texture_filter = 1
+mouse_filter = 2
+
+[node name="PrimerPlano" type="TextureRect" parent="Claro"]
+material = SubResource("hierba")
+anchor_right = 1.0
+expand_mode = 1
+stretch_mode = 0
+texture = ExtResource("fondo")
+texture_filter = 1
+mouse_filter = 2
+
+[node name="Senuelo" type="Control" parent="Claro"]
+unique_name_in_owner = true
+visible = false
+mouse_filter = 2
+script = ExtResource("cebo")
+
+[node name="Palma" type="TextureRect" parent="Claro"]
+visible = false
+expand_mode = 1
+stretch_mode = 0
+mouse_filter = 2
+texture_filter = 1
+texture = ExtResource("palma")
+
+[node name="Nombre" type="Label" parent="Claro"]
+unique_name_in_owner = true
+offset_left = 28.0
+offset_top = 15.0
+theme_override_colors/font_color = Color(1, 0.95, 0.8, 1)
+theme_override_colors/font_outline_color = Color(0.10, 0.16, 0.13, 1)
+theme_override_constants/outline_size = 6
+theme_override_font_sizes/font_size = 30
+
+[node name="Confianza" type="Label" parent="Claro"]
+unique_name_in_owner = true
+offset_left = 29.0
+offset_top = 56.0
+theme_override_colors/font_color = Color(1, 0.95, 0.8, 1)
+theme_override_colors/font_outline_color = Color(0.10, 0.16, 0.13, 1)
+theme_override_constants/outline_size = 5
+
+[node name="Retirarse" type="Button" parent="Claro"]
+unique_name_in_owner = true
+anchor_left = 1.0
+anchor_right = 1.0
+offset_left = -184.0
+offset_right = -20.0
+offset_top = 16.0
+offset_bottom = 66.0
+
+[node name="Panel" type="PanelContainer" parent="Claro"]
+anchor_top = 1.0
+anchor_bottom = 1.0
+anchor_right = 1.0
+offset_top = -146.0
+theme_override_styles/panel = SubResource("papel")
+
+[node name="Columna" type="VBoxContainer" parent="Claro/Panel"]
+alignment = 1
+
+[node name="Mensaje" type="Label" parent="Claro/Panel/Columna"]
+unique_name_in_owner = true
+horizontal_alignment = 1
+autowrap_mode = 3
+
+[node name="Medidor" type="ProgressBar" parent="Claro/Panel/Columna"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(205, 10)
+size_flags_horizontal = 4
+max_value = 1.0
+step = 0.01
+show_percentage = false
+
+[node name="Acciones" type="HBoxContainer" parent="Claro/Panel/Columna"]
+unique_name_in_owner = true
+alignment = 1
+theme_override_constants/separation = 10
+
+[node name="Mirada" type="Control" parent="."]
+anchor_right = 1.0
+anchor_bottom = 1.0
+visible = false
+texture_filter = 1
+mouse_filter = 0
+script = ExtResource("mirada")
+
+[node name="Cortina" type="Control" parent="."]
+anchor_right = 1.0
+anchor_bottom = 1.0
+script = ExtResource("pasto")
+

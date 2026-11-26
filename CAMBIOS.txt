@@ -1,0 +1,5 @@
+Cambios sobre Jardin-Navidad-etapas-1-3 (solo scripts/jardin.gd, scripts/interfaz.gd y GUIA.md):
+1. Guardado persistente en user://guardado.json: recuerdos abiertos, cupones canjeados y gatos encontrados.
+   Se carga al iniciar y se guarda al abrir un recuerdo, canjear un cupon y encontrar un gato.
+2. Texto roto corregido en el aviso de accion (" Â· " ahora es " · ") y en las caricias ("â™¥ Ã—" ahora es "♥ ×").
+Nada mas fue modificado: el arbol con shader, el joystick, el toque en el mapa y los gatos quedan igual.

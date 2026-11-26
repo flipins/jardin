@@ -1,0 +1,237 @@
+{
+  "ui": {
+    "inicio": "Flipin’s Garden",
+    "intro": "Te dejé algo junto a la casita. Cuando pases por el pasto alto, camina despacito. Tal vez alguien te siga.",
+    "jugar": "Entrar al jardín",
+    "pausa": "Pausa",
+    "pausa_texto": "El jardín te espera.",
+    "volver": "Seguir paseando",
+    "gatos": "Mis gatitos",
+    "cerrar": "Volver",
+    "accion": "Examinar",
+    "abrir": "Abrir",
+    "leido": "Volver a ver",
+    "carta": "Carta",
+    "foto": "Foto",
+    "cancion": "Canción",
+    "cupon": "Cupón",
+    "escuchar": "Abrir canción",
+    "canjear": "Canjear cupón",
+    "canjeado": "Cupón canjeado",
+    "encontrado": "¡Ya confía en ti!",
+    "acariciar": "Acariciar",
+    "caricia": "Ronronea y se acurruca contigo.",
+    "oculto": "Por descubrir",
+    "coleccion": "Encontrados · %d de %d",
+    "coleccion_vacia": "Camina por los parches de pasto alto para conocerlos.",
+    "coleccion_llena": "Toca un nombre para volver a verlo.",
+    "error_enlace": "No se pudo abrir el enlace.",
+    "exclamacion": "!",
+    "ayuda": "Toca el suelo para caminar. En PC también puedes usar WASD o las flechas y E para interactuar.",
+    "inicio_etiqueta": "NAVIDAD · UN REGALO PARA TI",
+    "nuevogato": "Se agregó a Mis gatitos.",
+    "album": "Álbum",
+    "continuar": "Continuar",
+    "nueva": "Nueva partida",
+    "ajustes": "Ajustes",
+    "creditos": "Créditos",
+    "confirmar": "Empezar de nuevo",
+    "aviso_nueva": "Se borrarán los recuerdos, los cupones canjeados y los gatitos de esta partida. ¿Quieres empezar de nuevo?",
+    "primera": "¿Entramos al jardín?",
+    "cancelar": "Cancelar",
+    "seguir": "Seguir",
+    "al_menu": "Volver al menú",
+    "progreso": "%d de %d descubrimientos",
+    "pestanas": {
+      "carta": "Cartas",
+      "foto": "Fotos",
+      "cancion": "Canciones",
+      "cupon": "Cupones",
+      "gato": "Gatitos"
+    },
+    "musica": "Música",
+    "efectos": "Efectos",
+    "vibracion": "Vibración",
+    "sin_motor": "Vibración no disponible",
+    "creditos_texto": "Pixel Crawler · Anokolisa\nSuper Pixel Effects Gigapack · Will Tice / unTied Games\npixel_16_woods · vegetación del jardín",
+    "caricias": "%s  ♥ ×%d",
+    "formato_accion": "%s · %s",
+    "fallo_guardado": "No se pudo guardar. Vuelve a intentarlo.",
+    "nivel": "%s · %d %%",
+    "encuentro_gato": {
+      "salir": "Dejar espacio",
+      "progreso": "Confianza · %d de %d",
+      "cebos": {
+        "hoja": "Agitar una hoja",
+        "premio": "Dejar un premio",
+        "cinta": "Mover una cinta"
+      },
+      "otro": "Lo mira un momento. %s",
+      "mano": "Mantén pulsado «Tender la mano» y espera a que se acerque.",
+      "tender": "Tender la mano",
+      "olfatear": "Se ha acercado a tus dedos y los olfatea con curiosidad.",
+      "reintentar": "Puedes volver a tenderle la mano cuando quieras.",
+      "acariciar": "Acariciar suavemente",
+      "mimo": "Se arrima a tu mano y cierra los ojos.",
+      "acercandose": "Camina hacia tu mano. Quédate quieta un momentito."
+    }
+  },
+  "objetos": [
+    {
+      "id": "sobre",
+      "tipo": "carta",
+      "titulo": "Para ti, antes del paseo",
+      "texto": "Si alguna vez me preguntas cuál es mi lugar favorito, creo que te diría que es cualquiera donde estés tú. Feliz Navidad, mi amor.",
+      "pos": [
+        164,
+        320
+      ],
+      "icono": "res://assets/detalles/carta.png"
+    },
+    {
+      "id": "postal",
+      "tipo": "foto",
+      "titulo": "Una postal del jardín",
+      "texto": "Guardé esta vista de nuestra casita para ti.",
+      "imagen": "res://assets/detalles/postal.png",
+      "pos": [
+        418,
+        285
+      ],
+      "icono": "res://assets/detalles/foto.png"
+    },
+    {
+      "id": "melodia",
+      "tipo": "cancion",
+      "titulo": "Paper Rings",
+      "texto": "Una canción para escuchar juntos mientras damos otra vuelta.",
+      "url": "https://open.spotify.com/search/Paper%20Rings%20Taylor%20Swift",
+      "pos": [
+        610,
+        164
+      ],
+      "icono": "res://assets/detalles/cancion.png"
+    },
+    {
+      "id": "merienda",
+      "tipo": "cupon",
+      "titulo": "Una tarde para los dos",
+      "texto": "Vale por una merienda, una película que tú elijas y toda mi tarde contigo.",
+      "pos": [
+        321,
+        381
+      ],
+      "icono": "res://assets/detalles/cupon.png"
+    }
+  ],
+  "gatos": [
+    {
+      "id": "miga",
+      "nombre": "Chubi",
+      "descripcion": "Chubi, rubio y blanco y sin cola, se queda a tu lado con las patitas juntas.",
+      "imagen": "res://assets/gatitos/chubi.png",
+      "pista": "Chubi sigue con los ojos el extremo de una cinta.",
+      "preferencia": "cinta",
+      "reaccion": "Chubi atrapa la cinta entre sus patas. Suéltala y deja que se acerque.",
+      "contacto": "Chubi roza tus dedos con su nariz rosada.",
+      "espera": 1.7,
+      "contento": "res://assets/gatitos/chubi_contento.png",
+      "nariz": [
+        0.56,
+        0.57
+      ],
+      "frente": [
+        0.53,
+        0.32
+      ],
+      "pasos": "res://assets/gatitos/chubi_pasos.png",
+      "hocico_perfil": [
+        40,
+        30
+      ]
+    },
+    {
+      "id": "nube",
+      "nombre": "Maki",
+      "descripcion": "Tu gatita calicó se acomoda contigo. Entre sus manchas negras y naranjas asoma un mechón blanco.",
+      "imagen": "res://assets/gatitos/maki.png",
+      "pista": "Maki levanta las orejas al oír una hoja seca.",
+      "preferencia": "hoja",
+      "reaccion": "Maki sigue el crujido con las orejas. Espera a que dé el primer paso.",
+      "contacto": "Maki apoya la mejilla en tu mano.",
+      "espera": 1.5,
+      "contento": "res://assets/gatitos/maki_contento.png",
+      "nariz": [
+        0.66,
+        0.59
+      ],
+      "frente": [
+        0.64,
+        0.38
+      ],
+      "pasos": "res://assets/gatitos/maki_pasos.png",
+      "hocico_perfil": [
+        40,
+        30
+      ]
+    },
+    {
+      "id": "mora",
+      "nombre": "Mochi",
+      "descripcion": "La mayor de las tres mascotas se sienta muy cerca. Su pelo negro y largo te roza la muñeca.",
+      "imagen": "res://assets/gatitos/mochi.png",
+      "pista": "Mochi alza la nariz y olfatea el aire.",
+      "preferencia": "premio",
+      "reaccion": "Mochi prueba el premio y se sienta a observarte. Dale un momento.",
+      "contacto": "Mochi inclina la cabeza para que le rasques detrás de la oreja.",
+      "espera": 2.3,
+      "contento": "res://assets/gatitos/mochi_contento.png",
+      "nariz": [
+        0.64,
+        0.49
+      ],
+      "frente": [
+        0.6,
+        0.23
+      ],
+      "pasos": "res://assets/gatitos/mochi_pasos.png",
+      "hocico_perfil": [
+        44,
+        27
+      ]
+    }
+  ],
+  "pasto": [
+    [
+      175,
+      333,
+      76,
+      36
+    ],
+    [
+      269,
+      173,
+      75,
+      40
+    ],
+    [
+      389,
+      153,
+      68,
+      43
+    ],
+    [
+      558,
+      306,
+      83,
+      43
+    ]
+  ],
+  "encuentros": {
+    "paso_px": 12,
+    "probabilidad_inicial": 0.07,
+    "incremento": 0.05,
+    "garantia": 7,
+    "maullido": "res://assets/gatitos/maullido.wav"
+  }
+}
